@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Lab - AI data choices</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef2ee;color:#18312f;font:16px/1.5 system-ui,sans-serif}main{max-width:750px;margin:48px auto;padding:0 22px 46px}header{margin-bottom:24px}h1{font-size:clamp(28px,5vw,46px);letter-spacing:-1.8px;line-height:1.08;margin:10px 0}h2{font-size:18px;margin:0 0 7px}.kicker,.status-label{color:#2b6b5e;font-size:12px;font-weight:750;letter-spacing:1.2px;text-transform:uppercase}p{margin:7px 0}small{color:#48605a}.panel{background:#fff;border-radius:18px;padding:22px;margin:12px 0;border:1px solid #d6e2db} .choice{display:flex;gap:18px;justify-content:space-between;align-items:center}.choice label{font-weight:700}.choice input{height:26px;width:26px;accent-color:#246659;flex:none}.choice p{font-size:14px;color:#536461}.fixed{padding:6px 10px;background:#e0ece6;border-radius:8px;font-size:13px;font-weight:700;white-space:nowrap}.actions{display:flex;gap:12px;flex-wrap:wrap}button{font:inherit;font-weight:700;padding:12px 18px;border-radius:9px;border:1px solid #246659;background:#fff;color:#246659;cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #bb7f12;outline-offset:4px}.status{border-left:5px solid #246659}.notice{font-size:13px;color:#49615b} .actions button{flex:1}.data{color:#142f29;font-weight:750} #log{font:13px/1.5 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#46625b}@media(max-width:520px){main{margin-top:25px}.panel{padding:17px}}
+</style></head>
+<body><main>
+<header><div class="kicker">Privacy Lab / independent concept</div><h1>Choose how your data is used.</h1><p>This is an offline, fictional platform prototype; it is not a PlayStation setting. No personal information is collected.</p></header>
+<section class="panel choice"><div><h2>Account &amp; security</h2><p>Information strictly necessary to provide the service and protect the account. Separate lawful-basis assessment required.</p></div><span class="fixed">Essential</span></section>
+<section class="panel choice"><div><label for="personalization">Optional recommendations</label><p>Personalized recommendations. This preference does not authorize AI training.</p></div><input id="personalization" type="checkbox"></section>
+<section class="panel choice"><div><label for="telemetryTraining">Optional AI training</label><p>Permit approved, minimized gameplay telemetry for future model development. Default is off. Core access does not depend on this choice.</p></div><input id="telemetryTraining" type="checkbox"></section>
+<section class="panel choice"><div><label for="minor">Simulate a child account</label><p>Optional training is blocked in this proposed design, even if an adult manages the account.</p></div><input id="minor" type="checkbox"></section>
+<section class="panel"><h2>Excluded from optional training</h2><p>Raw chat, voice recordings, credentials, payment data and child information.</p><small>Other data categories need a separate necessity, legal, safety and privacy review before inclusion.</small></section>
+<div class="actions"><button id="deny">Reject all optional uses</button><button id="save">Save demo choices</button></div>
+<section class="panel status" aria-live="polite"><div class="status-label">Simulated saved state</div><p id="state" class="data">New training enrollment blocked</p><p class="notice">Withdrawing consent stops future eligible use in this demo. A real service needs downstream exclusion, deletion and model-impact workflows; it must not promise automatic unlearning.</p><pre id="log">No saved changes.</pre></section>
+</main>
+<script>
+// Illustrative client-only state machine. Not connected to PlayStation or a production data system.
+(function(root){
+  function initial(){return {minor:false, telemetryTraining:false, personalization:false};}
+  function update(previous, field, checked) {
+    const next={...previous};
+    if(!["minor","telemetryTraining","personalization"].includes(field)) throw new Error("Unknown purpose");
+    next[field]=Boolean(checked);
+    if(next.minor){next.telemetryTraining=false;}
+    return next;
+  }
+  function eligible(state){return !state.minor && state.telemetryTraining === true;}
+  function denyAll(state){return {...state,telemetryTraining:false,personalization:false};}
+  const api={initial,update,eligible,denyAll};
+  if(typeof module!=="undefined" && module.exports) module.exports=api;
+  else root.ConsentDemo=api;
+})(typeof globalThis!=="undefined"?globalThis:this);
+</script>
+<script>
+let saved=ConsentDemo.initial(), draft={...saved};
+const fields=["minor","telemetryTraining","personalization"];
+function render(){for(const f of fields)document.getElementById(f).checked=draft[f];
+ document.getElementById("telemetryTraining").disabled=draft.minor;
+ document.getElementById("state").textContent=ConsentDemo.eligible(saved)?"New training enrollment permitted for approved telemetry":"New training enrollment blocked";}
+for(const f of fields)document.getElementById(f).addEventListener("change",e=>{draft=ConsentDemo.update(draft,f,e.target.checked);render();});
+function commit(){saved={...draft};document.getElementById("log").textContent="Demo receipt: "+JSON.stringify(saved);render();}
+document.getElementById("deny").addEventListener("click",()=>{draft=ConsentDemo.denyAll(draft);commit();});
+document.getElementById("save").addEventListener("click",commit);render();
+</script></body></html>
