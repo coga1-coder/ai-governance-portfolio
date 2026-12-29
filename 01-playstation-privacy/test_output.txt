@@ -1,0 +1,1 @@
+PASS: default-deny; purpose separation; opt-in; withdrawal; child lock; no re-enrollment; reject all; unsupported purpose rejection.

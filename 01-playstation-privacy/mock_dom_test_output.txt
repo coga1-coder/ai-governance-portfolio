@@ -1,0 +1,13 @@
+PASS | Consent default is denied
+PASS | Every supported state transition preserves source state and child lock
+PASS | Reject all preserves age state and clears both optional purposes
+PASS | Child cannot activate training; adulthood cannot auto-reenroll
+PASS | Unsupported purpose rejected
+PASS | HTML IDs and labels wired to matching inputs and buttons
+PASS | Mock DOM: optional recommendations do not enroll training
+PASS | Mock DOM: draft opt-in only activates after Save
+PASS | Mock DOM: child account disables training and save blocks enrollment
+PASS | Mock DOM: moving back to adult does not change training eligibility
+PASS | Mock DOM: opt-in and later reject-all immediately clears saved state
+PASS | No fetch, external URL, cookie, storage, form action or external dependency in HTML demo
+TOTAL 12 grouped checks; mock DOM test is not a full visual browser test.
