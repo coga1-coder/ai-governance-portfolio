@@ -1,0 +1,17 @@
+scenario,dimension,group,applicants,selected,selection_rate,impact_ratio,flag
+baseline,synthetic_race_group,A,100,74,0.74,1.0,no threshold flag
+baseline,synthetic_race_group,B,100,48,0.48,0.648649,investigate
+baseline,synthetic_sex_group,Men,100,68,0.68,1.0,no threshold flag
+baseline,synthetic_sex_group,Women,100,54,0.54,0.794118,investigate
+baseline,synthetic_race_group+synthetic_sex_group,A / Men,50,40,0.8,1.0,no threshold flag
+baseline,synthetic_race_group+synthetic_sex_group,A / Women,50,34,0.68,0.85,no threshold flag
+baseline,synthetic_race_group+synthetic_sex_group,B / Men,50,28,0.56,0.7,investigate
+baseline,synthetic_race_group+synthetic_sex_group,B / Women,50,20,0.4,0.5,investigate
+revised,synthetic_race_group,A,100,40,0.4,1.0,no threshold flag
+revised,synthetic_race_group,B,100,40,0.4,1.0,no threshold flag
+revised,synthetic_sex_group,Men,100,40,0.4,1.0,no threshold flag
+revised,synthetic_sex_group,Women,100,40,0.4,1.0,no threshold flag
+revised,synthetic_race_group+synthetic_sex_group,A / Men,50,20,0.4,1.0,no threshold flag
+revised,synthetic_race_group+synthetic_sex_group,A / Women,50,20,0.4,1.0,no threshold flag
+revised,synthetic_race_group+synthetic_sex_group,B / Men,50,20,0.4,1.0,no threshold flag
+revised,synthetic_race_group+synthetic_sex_group,B / Women,50,20,0.4,1.0,no threshold flag

@@ -1,0 +1,7 @@
+risk_id,risk,evidence,inherent_likelihood_1_5,inherent_impact_1_5,inherent_score,proposed_treatment,proposed_owner,target_likelihood_1_5,target_impact_1_5,target_score,evidence_required,status
+H-R1,Proxy-driven selection disparities,H2; synthetic test,5,5,25,Remove unsupported badge; validate job relevance; independent audit,HR analytics,2,5,10,Validation study and independent audit,Open
+H-R2,Automation bias / rubber-stamping,H3; scenario,4,5,20,"Meaningful reviewer checks; reason codes, overrides, quality sampling",Talent lead,2,5,10,"Review logs, training, sampled decisions",Open
+H-R3,Missing applicant notice or accommodation pathway,"H1,H2; scenario",3,5,15,"Notice lead time, public summary, accessible manual process",Legal + HR operations,1,5,5,Published materials and workflow test,Open
+H-R4,Sensitive data leakage or vendor misuse,H3; scenario,3,5,15,"Minimize data, isolate audit attributes, access/retention controls and DPA",Security + procurement,2,5,10,"Security assessment, DPA, access and purge tests",Open
+H-R5,Drift or unapproved model version,H3; scenario,4,4,16,"Version registry, change review, cohort monitoring, rollback",Model owner,2,4,8,"Version pin, monitoring and rollback evidence",Open
+H-R6,Invalid performance or missing data,"H2,H3; scenario",4,5,20,"Job analysis, representative data, error and accessibility checks",HR validation lead,2,5,10,Holdout performance and coverage review,Open

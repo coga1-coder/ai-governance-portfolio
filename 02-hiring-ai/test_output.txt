@@ -1,0 +1,6 @@
+Synthetic screening test: PASS (assertions); this is not a fairness certification.
+200 fabricated records; identical qualification ranges in all four cells.
+Baseline selects 122/200 (61%); revised selects 80/200 (40%).
+Lowest intersection ratio: 0.50 baseline; 1.00 revised.
+The revised outcome is constructed by equal synthetic qualifications and cannot establish real-world fairness.
+Counts, denominators, zero-reference handling, totals and ID uniqueness checked.
