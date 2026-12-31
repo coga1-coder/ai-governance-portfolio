@@ -1,0 +1,21 @@
+{
+  "catalog_records": 1882,
+  "vendor_watchlist": [
+    "advantech",
+    "emerson",
+    "festo",
+    "honeywell",
+    "johnson controls",
+    "mitsubishi electric",
+    "moxa",
+    "national instruments",
+    "rockwell",
+    "schneider electric",
+    "siemens",
+    "unitronics"
+  ],
+  "candidate_records": 5,
+  "confirmed_asset_matches": 0,
+  "scope": "Exact vendor-string triage of public known-exploited records. Not comprehensive OT vulnerability classification, no site inventory, scans, exposure checks, exploitation or patching performed. Catalog due dates are not asserted to apply to any fictional or private operator.",
+  "as_of": "2026-12-31"
+}

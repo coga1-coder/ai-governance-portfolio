@@ -1,0 +1,47 @@
+{
+  "rerun_files": 7,
+  "all_byte_identical": true,
+  "checks": [
+    {
+      "file": "benchmark.json",
+      "byte_identical": true,
+      "sha256": "93a1911276e92f247d123f0c2c85f6d4a99d1385b69871ded1b769a603bef2ac"
+    },
+    {
+      "file": "commissioning.json",
+      "byte_identical": true,
+      "sha256": "6faa84fd317675a19479cd9d00f9d9199368b83ff25a3aca15223caa89b7a0fa"
+    },
+    {
+      "file": "commissioning_metrics.csv",
+      "byte_identical": true,
+      "sha256": "d117f3ae8638fb4b366ef51ed315fa3152effae880e060516822a47319825abf"
+    },
+    {
+      "file": "experiment_metrics.csv",
+      "byte_identical": true,
+      "sha256": "8bf2ba9d1e74c61831d030a69ee20bea06ffa34c3280014f0a7404f292e223a9"
+    },
+    {
+      "file": "family_metrics.csv",
+      "byte_identical": true,
+      "sha256": "b6394f44199e58d97ef84ada7bb823095d8b784d5fa06fcfbd879fcc701731df"
+    },
+    {
+      "file": "kev_summary.json",
+      "byte_identical": true,
+      "sha256": "90b85aab664277213c2c8ff04f1628f0f7996108a3796a796382359421f1469d"
+    },
+    {
+      "file": "kev_watchlist.csv",
+      "byte_identical": true,
+      "sha256": "280fd74b1862a571517fa2e6b26f4a045b1006074352aa0120a6c2c237c7380b"
+    }
+  ],
+  "browser_acceptance": "NOT RUN: Chromium launcher exists but browser executable is absent.",
+  "dashboard_checks": {
+    "javascript_syntax": "PASS",
+    "mock_dom_interaction_checks_passed": 6,
+    "full_browser_acceptance": "NOT RUN"
+  }
+}

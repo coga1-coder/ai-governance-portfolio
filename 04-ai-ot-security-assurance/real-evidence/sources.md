@@ -1,0 +1,15 @@
+# Source register — provenance and permitted claims
+
+| ID | Primary source | Application / limit |
+|---|---|---|
+| S1 | [Skoltech Anomaly Benchmark (SKAB), waico/SKAB, commit b2c0d46c2971dcbfe71e26087b6d231998bb91c2](https://github.com/waico/SKAB/tree/b2c0d46c2971dcbfe71e26087b6d231998bb91c2), [dataset DOI](https://doi.org/10.34740/KAGGLE/DSV/1693952) | Yuriy Katser and coauthors, SKAB v0.9, recorded multichannel laboratory water circulation and fault experiments. Its README identifies GPLv3; obtain source separately. Project redistributes derived summary measurements and replay scores only, no original CSV or code. |
+| S2 | [CISA Known Exploited Vulnerabilities catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), [official GitHub mirror pinned at ec783829953e42a6a2f710ead72f66badf925094](https://github.com/cisagov/kev-data/tree/ec783829953e42a6a2f710ead72f66badf925094) | Catalog snapshot 2026-12-30 UTC; 1,882 parsed records. CISA date is a catalog date, not proof of applicability or any exposure. |
+| S3 | [CISA advisory AA22-083A (PDF)](https://www.cisa.gov/sites/default/files/publications/AA22-083A_TTPs_of_Indicted_State-Sponsored_Russian_Cyber_Actors_Targeting_the_Energy_Sector.pdf) | Public reporting on energy-sector cyber threats including manipulation of industrial safety systems in 2017. Defensive analysis only. |
+| S4 | [Mandiant, 2017 industrial safety incident analysis](https://cloud.google.com/blog/topics/threat-intelligence/attackers-deploy-new-ics-attack-framework-triton) | Primary incident response reporting: industrial process shutdown and safety-system compromise; neither SKAB nor this project reproduces or detects TRITON. |
+| S5 | [NIST SP 800-82 Rev. 3](https://csrc.nist.gov/pubs/sp/800/82/r3/final) | OT security considerations for reliability and safety. Published edition used; draft revisions are not asserted as final. |
+| S6 | [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework) | Governance and control traceability (illustrative, not conformance). |
+| S7 | [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) | Risk governance, mapping, measurement, and management. |
+| S8 | [OSHA recommended practices: hazard identification and assessment](https://www.osha.gov/safety-management/hazard-Identification) | Hazard evidence and worker consultation, not a legal applicability finding. |
+| S9 | [HAI Security Dataset paper](https://www.usenix.org/conference/cset20/presentation/shin) and [official repository](https://github.com/icsdataset/hai) | Candidate for subsequent cyber-labeled HIL validation; acquisition was unsuccessful due to size limits. Not used in any metric. |
+
+Data was retrieved via official GitHub source repositories on December 31, 2026. The manifest pins every input; see `source_manifest.json` for content hashes. No private systems, real employer telemetry, scans or interviews were accessed. Original project analysis and code are independently produced with AI assistance. All external sources remain attributed.

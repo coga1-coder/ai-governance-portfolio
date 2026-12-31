@@ -1,0 +1,41 @@
+{
+  "method": "Per-experiment robust-z, first 200 confirmed-normal readings fit, next 100 calibrate, fixed 99th percentile, causal three-sample persistence, reset on gaps >2s",
+  "evaluation_status": "Exploratory follow-up on previously inspected experiments; not independent holdout or new field validation. Healthy-prefix eligibility is retrospectively established by labels, rather than known in live operation. No claims of improved production safety.",
+  "eligible_experiments": 33,
+  "rejected_experiments": [
+    {
+      "experiment": "skab/data/other/2.csv",
+      "reason": "First 300 records not demonstrably normal; do not commission",
+      "rows": 780
+    }
+  ],
+  "commissioning_observations_excluded": 9900,
+  "rejected_observations": 780,
+  "metrics": {
+    "n": 26721,
+    "tn": 11105,
+    "fp": 2933,
+    "fn": 4290,
+    "tp": 8393,
+    "precision": 0.7410383189122374,
+    "recall": 0.6617519514310495,
+    "fpr": 0.20893289642399202,
+    "f1": 0.6991544837352659,
+    "accuracy": 0.7296882601699038,
+    "auroc": 0.7601056703110515,
+    "average_precision": 0.75292566319293,
+    "false_positive_samples_per_observed_normal_hour": 752.1584271263713,
+    "events": 33,
+    "events_detected": 30,
+    "event_recall": 0.9090909090909091,
+    "median_event_delay_seconds_detected_only": 28.5,
+    "event_recall_including_rejected_experiments": 0.8823529411764706,
+    "gate_checks": {
+      "recall": false,
+      "fpr": false,
+      "event_recall_including_rejected": false
+    },
+    "benchmark_gate_pass": false
+  },
+  "production_decision": "HOLD"
+}

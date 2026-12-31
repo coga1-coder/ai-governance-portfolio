@@ -1,0 +1,20 @@
+test_all_experiments_accounted (test_validation.TestValidation.test_all_experiments_accounted) ... ok
+test_bad_schema (test_validation.TestValidation.test_bad_schema) ... ok
+test_binary_counts (test_validation.TestValidation.test_binary_counts) ... ok
+test_confusion_matrix_totals (test_validation.TestValidation.test_confusion_matrix_totals) ... ok
+test_event_delay (test_validation.TestValidation.test_event_delay) ... ok
+test_exact_hash (test_validation.TestValidation.test_exact_hash) ... ok
+test_gate_failures_preserved (test_validation.TestValidation.test_gate_failures_preserved) ... ok
+test_kev_no_claimed_exposures (test_validation.TestValidation.test_kev_no_claimed_exposures) ... ok
+test_missed_event (test_validation.TestValidation.test_missed_event) ... ok
+test_no_positive_denominator (test_validation.TestValidation.test_no_positive_denominator) ... ok
+test_no_temporal_overlap (test_validation.TestValidation.test_no_temporal_overlap) ... ok
+test_nonfinite (test_validation.TestValidation.test_nonfinite) ... ok
+test_replay_scores (test_validation.TestValidation.test_replay_scores) ... ok
+test_robust_constant (test_validation.TestValidation.test_robust_constant) ... ok
+test_threshold_strict (test_validation.TestValidation.test_threshold_strict) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.025s
+
+OK

@@ -1,13 +1,19 @@
 # Fulfillment Shield
 **AI, IT/OT Cybersecurity & HSE Assurance Lab**  
-Independent, AI-assisted portfolio project · December 2026 · Professional portfolio edition (technical v1.1 unchanged)
+Independent, AI-assisted portfolio project · December 2026 · v2.0 real-evidence extension; technical v1.1 simulation preserved
 
-## Start here — enterprise GRC capstone
+## Start here — v2.0 recorded industrial evidence
+
+**[Industrial Cybersecurity, AI & Operational Safety Assurance](real-evidence/README.md)** — 35 external physical-testbed files and a pinned CISA KEV snapshot verified; 37,401 recorded evaluation observations, 34 experiments, 1,882 vulnerability catalog records screened, 5 vendor candidates. Includes a [historical data replay](real-evidence/dashboard.html) (download and open locally), [measured model comparison](real-evidence/evidence/benchmark.json), and [real incident assurance case](real-evidence/incident_safety_case.md).
+
+The global and exploratory commissioning models missed their acceptance thresholds; production remains **HOLD**. This extension uses recorded physical-fault evidence (not attack telemetry) and real public vulnerability and incident evidence. No production deployment or verified asset exposure. The v1.1 simulation below remains unchanged in scope; its results are synthetic.
+
+## v1.1 — enterprise GRC capstone (simulation)
 **Portfolio distribution: ready as an offline simulation after package verification. Independent professional review pending. Production deployment: HOLD.**
  
 [Executive GRC brief & program index](grc/README.md) · [NIST CSF 2.0 profile (22 categories)](grc/nist_csf_profile.csv) · [Cybersecurity policy](grc/security_policy.md) · [Vendor diligence](grc/vendor_due_diligence.md) · [12-action POA&M](grc/poam.csv) · [Full technical validation report](grc/v1_1_validation_report.md)
  
-The new program introduces a fictional organizational context, six supplemental risks (21 total across two registers), a 22-category profile, proposed policy, vendor review, treatment actions and a governance schedule. The original technical release is preserved, including its limits. The profile is category-level and uses a project-specific evidence scale, not a compliance grade or NIST tier. No vendor or organization has been assessed in real life.
+The v1.1 simulation introduces a fictional organizational context, six supplemental risks (21 total across two registers), a 22-category profile, proposed policy, vendor review, treatment actions and a governance schedule. The original technical release is preserved, including its limits. The profile is category-level and uses a project-specific evidence scale, not a compliance grade or NIST tier. No vendor or organization has been assessed in real life.
  
 ## Executive decision: HOLD
 A fictional automated fulfillment facility needs visibility into anomalous telemetry and workplace hazards without allowing AI to operate machinery or override human safety decisions. This offline lab implements a simple trained ML detector, a deny-by-default application policy, separate HSE reporting and corrective-action review gates, and verifiable evidence. It is not deployed at FedEx or any employer.
@@ -60,5 +66,5 @@ The run rewrites synthetic evidence; make a copy before comparing. Confirm the d
 - [Initial candidate metrics](evidence/candidate1_metrics.json) preserve the 79% held-out recall failure; this was not a final test pass.
 - To reproduce additional independent checks from a fresh copy, run `python verify_release.py PATH_TO_RELEASE_ZIP` (the verifier itself creates a separate JSON report).
 
-## Boundaries
+## v1.1 simulation boundaries
 All scenarios, assets, people/roles and data are fictional. The policy is executable application logic, not authentication, actual network segmentation or physical safety logic. The ML model predicts synthetic data labels, not real failures, accidents or safety risk. HSE routing is a training example, not an emergency response procedure, legal compliance determination or permission to operate/restart machinery. Actual workplaces require qualified personnel, validated site controls, worker consultation, applicable legal review and competent authorization. No clinical, employee or real industrial data; no LLM or industrial protocol traffic; no attack on systems. Framework mappings are illustrative, not audits, certification, or proof of CompTIA competency. 
