@@ -1,0 +1,2 @@
+27/23/3/1/27 PASS
+Actual desktop/mobile browser: NOT RUN. Local Chromium executable missing. Mock DOM logic and Python static HTML checks only.

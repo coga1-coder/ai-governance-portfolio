@@ -1,0 +1,19 @@
+control,domain,concept_mapping,implementation,verification,status,next_evidence
+C01,OT inventory,NIST 800-82 asset management,inventory.json,8 modeled assets,Lab only,Physical inventory reconciliation
+C02,Logical separation,NIST 800-82 segmentation; Security+,"Gate role, route checks",27 policy fixtures,Lab only,Actual conduits and firewall tests
+C03,Safety isolation,NIST 800-82 safety/availability; ISO 45001 concepts,SAFE-01 excluded; no actuation,test_12,Lab only,Independent safety validation
+C04,Minimal telemetry,NIST AI RMF MAP; privacy,Exact schema and payload omission,test_24–25,Lab only,Data inventory and retention
+C05,Model input quality,AI RMF MEASURE,Range/freshness parameters,test_09; policy fixtures,Lab only,Field validation
+C06,AI performance,AI RMF MEASURE,Holdout + baseline,metrics.json,Lab only,Representative labeled observations
+C07,AI risk decision,AI RMF MANAGE; ISO 42001 AIMS concepts,Acceptance criteria; HOLD,metrics.json,Lab criteria met; production HOLD,Independent representative evaluation and approvals
+C08,Model integrity,AI RMF MEASURE; Security+,Validate numeric/model fields,test_04–08,Lab only,Artifact provenance
+C09,Monitoring evidence,Security+; NIST 800-82 monitoring,Hash-chain audit events,test_20–25,Partial,"External anchor, real SIEM"
+C10,Recovery,NIST 800-82 continuity; A+ backup themes,Temporary copy restore + tamper detection,recovery_check.json,Lab only,Timed BCP exercise
+C11,Hazard identification,OSHA recommended practices; ISO 45001 concepts,Independent deterministic HSE routing,12 report fixtures,Lab only,Worker and qualified site review
+C12,Environmental review,ISO 14001 concepts,Release escalation; CAPA environmental review,H03; test_hse.test_11,Lab only,Aspects and applicable requirements
+C13,Corrective actions,ISO 45001 / 14001 continual improvement concepts,Separate reviewer and verification fields,6 closure fixtures,Lab only,Authenticated actual review
+C14,Worker consultation,ISO 45001 participation concepts,Feedback review gate,test_hse.test_10,Lab only,Real consultation evidence
+C15,Governance,AI RMF GOVERN; ISO 42001 system concepts,Risk/owner register and hold decision,risk_register.csv; model_card.md,Design,Organizational approval
+C16,Identity assurance,Security+ authentication concepts,Not implemented,None,Gap,MFA/authenticated claims; threat review
+C21,Configuration integrity,NIST AI RMF and Security+ integrity concepts,Canonical release pin; fail-closed on mismatch,test_release.py; verify_release.py,Lab only,Externally signed config and release approvals
+C22,Reference and shift management,NIST AI RMF MEASURE/MANAGE concepts,Fixed validated profile and explicit approval; unknown conditions blocked,model_card.md; test_release.py,Lab only,Authenticated reference provenance and field drift validation

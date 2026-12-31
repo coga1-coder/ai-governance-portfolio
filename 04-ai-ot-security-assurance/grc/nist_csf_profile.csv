@@ -1,0 +1,23 @@
+category_id,local_outcome,current_level,target_level,gap,evidence,target_evidence,owner,priority,action_id
+GV.OC,Mission and context,1,3,2,program_charter.md,Approved scope and stakeholder obligations,GRC lead,High,A12
+GV.RM,Risk approach,1,3,2,../docs/risk_register.csv; enterprise_risk_supplement.csv,Approved appetite; validated residual scoring,GRC lead,High,A12
+GV.RR,Accountability,1,3,2,program_charter.md,Named owners and delegated authority,Executive sponsor,High,A12
+GV.PO,Policy lifecycle,1,3,2,security_policy.md,Approved policy and communication evidence,GRC lead,High,A12
+GV.OV,Management oversight,1,3,2,operating_schedule.md,Recorded governance and risk decisions,Executive sponsor,High,A12
+GV.SC,Supplier risk,1,3,2,vendor_assessment.csv,Verified supplier and signed risk decision,Procurement,Critical,A04
+ID.AM,Inventory,2,3,1,../inventory.json,Reconciled real asset and data inventory,OT engineering,High,A03
+ID.RA,Risk identification,1,3,2,../docs/risk_register.csv; enterprise_risk_supplement.csv,Validated threat and impact assessments,GRC lead,High,A12
+ID.IM,Improvement,2,3,1,v1_1_validation_report.md; poam.csv,Repeat independent improvement reviews,GRC lead,High,A11
+PR.AA,Access and identity,2,3,1,../policy.json; ../evidence/scenario_results.json,"Authenticated access, MFA and entitlement review",Security engineering,Critical,A01
+PR.AT,Training,1,3,2,security_policy.md; operating_schedule.md,Verified role-based training attendance,GRC / HSE,High,A10
+PR.DS,Data protection,2,3,1,../docs/architecture.md; ../evidence/audit_log.jsonl,"Retention, encryption and permitted data flows verified",Privacy / security,High,A06
+PR.PS,Platform protection,2,3,1,../tests/test_release.py; ../lab.py,"Signed releases, hardened instances and managed vulnerability evidence",Security engineering,Critical,A05
+PR.IR,Infrastructure resilience,1,3,2,../docs/architecture.md; ../evidence/recovery_check.json,Tested physical/logical separation and recovery design,OT engineering,Critical,A02
+DE.CM,Monitoring,2,3,1,../evidence/metrics.json; ../evidence/audit_log.jsonl,Representative monitoring and independent log anchor,SOC / AI assurance,Critical,A07
+DE.AE,Event assessment,2,3,1,../evidence/scenario_results.json; ../docs/model_card.md,Validated alert triage and workload thresholds,SOC / AI assurance,High,A07
+RS.MA,Incident coordination,1,3,2,../docs/incident_response.md,Signed roles and practiced tabletop,SOC,High,A08
+RS.AN,Incident investigation,2,3,1,../evidence/audit_log.jsonl; ../docs/incident_response.md,Verified evidence preservation and case investigation,SOC,High,A08
+RS.CO,Incident communication,1,3,2,operating_schedule.md; ../docs/incident_response.md,Verified contacts and incident communications exercise,SOC / HSE,High,A08
+RS.MI,Mitigation,2,3,1,../evidence/scenario_results.json; ../evidence/hse_scenario_results.json,Independently validated containment workflows,OT / SOC / HSE,Critical,A09
+RC.RP,Recovery practice,2,3,1,../evidence/recovery_check.json,Real controlled exercise and approved RTO/RPO,Operations,Critical,A09
+RC.CO,Recovery communication,1,3,2,operating_schedule.md; ../docs/incident_response.md,Verified communications and authorized release records,Operations,High,A09

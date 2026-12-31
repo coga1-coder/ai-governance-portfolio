@@ -1,0 +1,7 @@
+id,risk,domain,likelihood_1_5,impact_1_5,inherent,owner,treatment_action,related_control,residual,status
+R16,Unverified real identity,Cyber,4,5,20,Security engineering,A01,C16,Not assessed,Open / proposed
+R17,Supplier compromise or unauthorized use,Third party,4,5,20,Procurement,A04,C04;C15,Not assessed,Open / proposed
+R18,Unverified platform patching and release provenance,Cyber / AI,3,5,15,Security engineering,A05,C08;C21,Not assessed,Open / proposed
+R19,Unapproved real retention and handling,Privacy,3,4,12,Privacy lead,A06,C04;C09,Not assessed,Open / proposed
+R20,Untested organizational incident communications and recovery,Continuity,3,5,15,Operations / SOC,A08;A09,C09;C10,Not assessed,Open / proposed
+R21,Inadequate security and HSE training or consultation,People / HSE,3,4,12,HSE / GRC,A10,C11;C14,Not assessed,Open / proposed

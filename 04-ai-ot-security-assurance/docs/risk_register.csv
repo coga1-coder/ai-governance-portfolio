@@ -1,0 +1,16 @@
+id,risk,domain,likelihood_1_5,impact_1_5,inherent,owner_role,proposed_treatment,lab_evidence,status,production_gap
+R01,Unauthorized control operation,OT,3,5,15,OT engineering,Read-only application boundary,test_03; test_11,Lab tested,No real firewall or machine testing
+R02,Spoofed identity/zone,Cyber,4,4,16,SOC,Role and route allowlists,scenario_results.json,Partial,No authentication or attestation
+R03,Unsafe or malformed telemetry,AI/OT,3,4,12,AI assurance,Strict schema/range/freshness,test_09; policy cases,Lab tested,Real sensor validation
+R04,Missed anomaly,AI,4,4,16,AI assurance,Human review; holdout recall gate,metrics.json,Open,157 normal and 124 shifted false negatives; real labels needed
+R05,Alert overload under shift,AI,4,4,16,AI assurance,Fixed commissioning reference profile and unsupported drift denial; HOLD,metrics.json,Lab criteria met; residual risk open,"13.0% conditional FPR; alert burden, independent data and reference provenance unresolved"
+R06,Corrupt model parameters,AI,3,4,12,AI assurance,Validate parameters and fail closed,test_04–08,Lab tested,Signed artifacts and access control
+R07,Sensitive payload logging,Privacy,3,4,12,Privacy lead,Minimize log fields,test_24–25,Lab tested,Retention and real privacy review
+R08,Evidence mutation or loss,Cyber,3,4,12,SOC,"Hash chain, manifest, restore",test_20–29,Partial,External anchor and verified backups
+R09,Human-reported hazard suppressed by AI,HSE/AI,3,5,15,HSE lead,Independent report routing,test_hse.test_03; H01–H03,Lab tested,No site workflow deployment
+R10,Premature corrective action closure,HSE,3,5,15,HSE lead,Independent record review,hse_closure_results.json,Lab tested,"Authenticated review, actual verification"
+R11,Environmental incident overlooked,Environment,3,5,15,Environmental lead,Escalate release category,H03; closure gate,Lab tested,Site-specific environmental assessment
+R12,Physical safety boundary compromised,HSE/OT,2,5,10,Safety and OT leads,Exclude safety asset from access,test_12; H02,Lab tested,Safety engineering and site controls
+R13,Operational disruption,OT,3,5,15,Operations,Offline analysis; no actuators,architecture.md; recovery,Partial,Real BCP/RTO/RPO and validated failover
+R14,Workers excluded from corrective actions,HSE,3,4,12,HSE lead,Review worker feedback,closure test HSE 10,Partial,Actual worker participation
+R15,Corrupt or widened trusted configuration,Cyber/OT,3,5,15,OT engineering,Pinned canonical policy and inventory; deny on mismatch,test_release.py; verify_release.py,Lab tested,Signed configuration and external trust root

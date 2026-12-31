@@ -1,0 +1,11 @@
+{
+  "passed": 141,
+  "checks": 141,
+  "failures": [],
+  "current_design_level_1": 12,
+  "current_lab_level_2": 10,
+  "vendor_score": 13.33,
+  "mandatory_vendor_gaps": 7,
+  "production": "HOLD",
+  "scope": "Documentation consistency only; not professional audit or field validation."
+}

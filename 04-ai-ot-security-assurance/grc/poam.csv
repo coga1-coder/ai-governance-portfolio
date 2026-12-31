@@ -1,0 +1,13 @@
+action_id,csf_ids,risk_ids,owner,priority,proposed_day_after_authorization,deliverable,closure_evidence,dependencies,status
+A01,PR.AA,R02;R16,Security engineering,Critical,30,Design and test authenticated identities and access reviews,"Independent identity control test, entitlement report and approvals",A02,OPEN / NOT AUTHORIZED
+A02,PR.IR,R01;R12;R13,OT engineering,Critical,30,Qualified isolation and no-command path validation,"Approved diagram, independently tested separation and HSE/OT sign-off",A03,OPEN / NOT AUTHORIZED
+A03,ID.AM,R01;R13,OT engineering,High,15,Reconcile asset and dependency inventory,Site-owned validated inventory and baseline,None,OPEN / NOT AUTHORIZED
+A04,GV.SC,R17,Procurement,Critical,30,Collect and objectively review supplier evidence and contract,Mandatory items verified; signed approval or continued defer,A03,OPEN / NOT AUTHORIZED
+A05,PR.PS,R06;R15;R18,Security engineering,Critical,45,Establish independent artifact provenance and vulnerability management,"Signed/config provenance review, remediation and independent release checks",A01,OPEN / NOT AUTHORIZED
+A06,PR.DS,R07;R19,Privacy / security,High,45,Agree data classification and retention; verify protected handling,"Approved data flow, retention and access/crypto evidence",A03,OPEN / NOT AUTHORIZED
+A07,DE.CM;DE.AE,R03;R04;R05;R08,SOC / AI assurance,Critical,60,"Collect representative labels, set precision/workload criteria and trusted logging","Independent evaluation, approved profile and monitoring evidence",A01;A05;A06,OPEN / NOT AUTHORIZED
+A08,RS.MA;RS.AN;RS.CO,R08;R20,SOC,High,60,Conduct simulated-to-approved incident tabletop and communications review,Qualified reviewers' exercise results and follow-up,A01;A06,OPEN / NOT AUTHORIZED
+A09,RS.MI;RC.RP;RC.CO,R09;R10;R11;R12;R13;R20,Operations / OT / HSE,Critical,75,Validate operational recovery and HSE workflow separately,"Qualified site approval, independent recovery exercise, no bypass",A02;A08;A10,OPEN / NOT AUTHORIZED
+A10,PR.AT,R09;R14;R21,GRC / HSE,High,45,Develop role training and worker consultation evidence,Approved training materials and participation records,A03,OPEN / NOT AUTHORIZED
+A11,ID.IM,R04;R05;R15;R18,GRC lead,High,90,"Track lessons, repeat checks and independent review","Signed review of findings, unresolved gaps and action status",A05;A07;A09,OPEN / NOT AUTHORIZED
+A12,GV.OC;GV.RM;GV.RR;GV.PO;GV.OV;ID.RA,R16;R17;R18;R19;R20;R21,Executive sponsor / GRC,High,90,"Convene review; approve scope, roles, policy and risk decisions only if evidence supports",Recorded decision; HOLD if any critical approval absent,A01;A04;A07;A09;A11,OPEN / NOT AUTHORIZED

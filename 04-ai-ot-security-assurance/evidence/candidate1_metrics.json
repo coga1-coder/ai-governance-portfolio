@@ -1,0 +1,112 @@
+{
+  "acceptance": {
+    "lab_criteria_met": false,
+    "max_holdout_fpr": 0.2,
+    "max_shift_fpr": 0.2,
+    "min_holdout_recall": 0.8,
+    "min_shift_recall": 0.8,
+    "production_authorized": false,
+    "reason": "Independent OT/HSE review, authenticated deployment controls and representative data not available",
+    "status": "HOLD"
+  },
+  "baseline_holdout": {
+    "fn": 188,
+    "fp": 12,
+    "n": 1000,
+    "tn": 688,
+    "tp": 112
+  },
+  "holdout": {
+    "accuracy": 0.883,
+    "f1": 0.802030456852792,
+    "fn": 63,
+    "fp": 54,
+    "fpr": 0.07714285714285714,
+    "n": 1000,
+    "precision": 0.8144329896907216,
+    "recall": 0.79,
+    "tn": 646,
+    "tp": 237
+  },
+  "holdout_by_scenario": {
+    "auth_anomaly": {
+      "count": 96,
+      "flagged": 60
+    },
+    "collector_overload": {
+      "count": 94,
+      "flagged": 84
+    },
+    "link_degradation": {
+      "count": 110,
+      "flagged": 93
+    },
+    "normal": {
+      "count": 700,
+      "flagged": 54
+    }
+  },
+  "hse_closure_cases": 6,
+  "hse_closure_passed": 6,
+  "hse_routing_cases": 12,
+  "hse_routing_passed": 12,
+  "log_count": 27,
+  "log_head": "555cbf9a292d953747b7d699faa27256a01fd2ca0134cee9f19541f73c5860cf",
+  "policy_blocked": 23,
+  "policy_cases": 27,
+  "policy_monitor": 3,
+  "policy_passed": 27,
+  "policy_review": 1,
+  "reference_n": 2400,
+  "shift": {
+    "accuracy": 0.889,
+    "f1": 0.8171334431630973,
+    "fn": 52,
+    "fp": 59,
+    "fpr": 0.08428571428571428,
+    "n": 1000,
+    "precision": 0.8078175895765473,
+    "recall": 0.8266666666666667,
+    "tn": 641,
+    "tp": 248
+  },
+  "shift_unadjusted": {
+    "accuracy": 0.78,
+    "f1": 0.7243107769423559,
+    "fn": 11,
+    "fp": 209,
+    "fpr": 0.2985714285714286,
+    "n": 1000,
+    "precision": 0.5803212851405622,
+    "recall": 0.9633333333333334,
+    "tn": 491,
+    "tp": 289
+  },
+  "simulation_only": true,
+  "threshold": 0.6,
+  "training_n": 2400,
+  "validation": {
+    "accuracy": 0.91,
+    "f1": 0.848993288590604,
+    "fn": 47,
+    "fp": 43,
+    "fpr": 0.06142857142857143,
+    "n": 1000,
+    "precision": 0.8547297297297297,
+    "recall": 0.8433333333333334,
+    "tn": 657,
+    "tp": 253
+  },
+  "validation_shift": {
+    "accuracy": 0.905,
+    "f1": 0.8450244698205547,
+    "fn": 41,
+    "fp": 54,
+    "fpr": 0.07714285714285714,
+    "n": 1000,
+    "precision": 0.8274760383386581,
+    "recall": 0.8633333333333333,
+    "tn": 646,
+    "tp": 259
+  }
+}

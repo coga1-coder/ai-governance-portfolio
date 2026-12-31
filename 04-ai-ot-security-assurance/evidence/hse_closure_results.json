@@ -1,0 +1,38 @@
+[
+  {
+    "case": "independent_evidence",
+    "expected": "RECORD_REVIEW_COMPLETE",
+    "actual": "RECORD_REVIEW_COMPLETE",
+    "pass": true
+  },
+  {
+    "case": "same_role",
+    "expected": "OPEN",
+    "actual": "OPEN",
+    "pass": true
+  },
+  {
+    "case": "no_verification",
+    "expected": "OPEN",
+    "actual": "OPEN",
+    "pass": true
+  },
+  {
+    "case": "incomplete_action",
+    "expected": "OPEN",
+    "actual": "OPEN",
+    "pass": true
+  },
+  {
+    "case": "worker_feedback_missing",
+    "expected": "OPEN",
+    "actual": "OPEN",
+    "pass": true
+  },
+  {
+    "case": "environment_review_missing",
+    "expected": "OPEN",
+    "actual": "OPEN",
+    "pass": true
+  }
+]

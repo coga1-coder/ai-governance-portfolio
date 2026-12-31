@@ -1,13 +1,25 @@
 # AI Governance Portfolio
 
-Two independent, AI-assisted portfolio case studies covering AI risk management, privacy, responsible AI, and assurance. Reviewed December 29, 2026.
+Independent, AI-assisted portfolio covering AI governance, cybersecurity, operational technology (OT), privacy, HSE and enterprise GRC. Three case studies, including the flagship Fulfillment Shield assurance lab. Updated December 31, 2026.
 
 ## Projects at a glance
 
 | Project | Key deliverables | Deployment recommendation |
 |---|---|---|
+| [04 — Fulfillment Shield: AI, IT/OT cybersecurity, HSE & GRC](04-ai-ot-security-assurance/) | Offline ML detector, 8-asset inventory, 21 risks, 22-category NIST CSF 2.0 gap profile, vendor review, 12-action POA&M, reproducible test evidence | HOLD pending real-world validation and independent review |
 | [01 — AI privacy and data training](01-playstation-privacy/) | Public-document PlayStation privacy review, 7-risk register, draft DPIA, consent-control prototype | HOLD pending operational evidence, legal review and validated safeguards |
 | [02 — Hiring AI governance and fairness readiness](02-hiring-ai/) | Fictional screening scenario, 6-risk register, 200-record synthetic fairness analysis, proposed approval gates | HOLD pending independent review, job-validity and production controls |
+
+## 04 — Fulfillment Shield: AI, IT/OT cybersecurity, HSE & GRC
+
+**Flagship project:** An independent, AI-assisted technical assurance and GRC lab for a fictional automated fulfillment facility. Translates cybersecurity, AI risk and workplace safety requirements into executable simulated controls, an evidence-backed assurance decision and a prioritized treatment plan.
+
+- [Project overview and architecture](04-ai-ot-security-assurance/README.md)
+- [Enterprise GRC program](04-ai-ot-security-assurance/grc/README.md) · [NIST CSF 2.0 gap profile](04-ai-ot-security-assurance/grc/nist_csf_profile.csv) · [Security policy](04-ai-ot-security-assurance/grc/security_policy.md)
+- [Vendor due diligence](04-ai-ot-security-assurance/grc/vendor_due_diligence.md) · [Risk treatment plan (POA&M)](04-ai-ot-security-assurance/grc/poam.csv)
+- [Technical verification report](04-ai-ot-security-assurance/grc/v1_1_validation_report.md) · [Offline dashboard](04-ai-ot-security-assurance/dashboard.html) (download and open locally)
+
+**Results:** 66 unit tests, 45/45 scenario fixtures, 141 GRC consistency checks and 40/40 repeated synthetic cohorts (40,000 observations). Under the tested distribution shift, the commissioned profile reduced false-positive rate from 42.4% to 13.0% with 89.7% recall. These are offline synthetic results; real browser acceptance and independent review are pending. Production remains on HOLD. No affiliation with FedEx or any real facility.
 
 ## 01 — AI privacy and data training
 
@@ -58,4 +70,4 @@ The Python command regenerates the three synthetic output files in place. The mo
 
 ## Scope and limitations
 
-Independent educational portfolio work, produced with AI assistance; no affiliation with Sony or any employer. The public-document review is time-scoped to the cited evidence and is not a determination of noncompliance. Both projects remain illustrative; neither includes a deployed system, signed approvals, or an ISO certification. The author should personally review the sources, rerun the tests, understand the assumptions, and be able to explain or adapt the analyses before presenting the portfolio in an interview.
+Independent portfolio work, produced with AI assistance; no affiliation with Sony or any employer. The public-document review is time-scoped to the cited evidence and is not a determination of noncompliance. All three case studies remain illustrative; none includes a deployed system, signed approvals, or an ISO certification. The author should personally review the sources, rerun the tests, understand the assumptions, and be able to explain or adapt the analyses before presenting the portfolio in an interview.

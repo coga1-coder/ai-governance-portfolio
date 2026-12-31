@@ -1,0 +1,13 @@
+{
+  "scope": "Fictional fulfillment facility; simulated assets only",
+  "assets": [
+    {"id":"PLC-01","class":"conveyor controller","zone":"OT_CELL","criticality":"critical","owner":"OT engineering","monitorable":true,"lifecycle":"supported","baseline":"lab-controller-v1"},
+    {"id":"HMI-01","class":"operator display","zone":"OT_CELL","criticality":"high","owner":"OT operations","monitorable":true,"lifecycle":"supported","baseline":"lab-hmi-v1"},
+    {"id":"SENSOR-01","class":"condition sensor","zone":"OT_CELL","criticality":"high","owner":"maintenance","monitorable":true,"lifecycle":"supported","baseline":"lab-sensor-v1"},
+    {"id":"SAFE-01","class":"safety boundary model","zone":"SAFETY","criticality":"critical","owner":"safety lead","monitorable":false,"lifecycle":"isolated","baseline":"no-interface"},
+    {"id":"COLLECT-01","class":"telemetry collector","zone":"OT_DMZ","criticality":"high","owner":"OT engineering","monitorable":true,"lifecycle":"supported","baseline":"lab-collector-v1"},
+    {"id":"ANALYTICS-01","class":"offline ML analysis","zone":"ANALYTICS","criticality":"medium","owner":"AI assurance","monitorable":true,"lifecycle":"supported","baseline":"lab-python-v1"},
+    {"id":"WORK-01","class":"IT workstation","zone":"ENTERPRISE_IT","criticality":"medium","owner":"IT support","monitorable":false,"lifecycle":"supported","baseline":"lab-workstation-v1"},
+    {"id":"LOG-01","class":"local evidence store","zone":"ANALYTICS","criticality":"high","owner":"security operations","monitorable":false,"lifecycle":"supported","baseline":"lab-json-v1"}
+  ]
+}

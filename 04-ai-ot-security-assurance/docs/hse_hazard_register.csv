@@ -1,0 +1,9 @@
+hazard_id,fictional_hazard,potential_impact,severity_1_5,likelihood_1_5,priority_score,proposed_control_category,owner_role,validation_needed,status
+H01,Conveyor-person near miss,Injury,4,2,8,Engineering / elimination feasibility,HSE and OT engineering,Qualified site hazard review and worker feedback,Escalated (simulation)
+H02,Safety boundary concern,Severe injury,5,1,5,Engineering,Safety lead,Independent safety evaluation,Escalated (simulation)
+H03,Potential environmental release,Environmental impact,3,2,6,Elimination / engineering feasibility,Environmental lead,Site-specific assessment and legal review,Escalated (simulation)
+H04,Ergonomic concern,Musculoskeletal harm,2,3,6,Engineering / substitution feasibility,Operations and HSE,Worker consultation; competent assessment,CAPA review
+H05,Housekeeping concern,Trip or property damage,2,2,4,Elimination,Operations,Qualified inspection,CAPA review
+H06,Active equipment condition concern,Potential injury or disruption,3,2,6,Engineering,OT engineering and HSE,Site procedures; qualified review,Escalated (simulation)
+H07,Worker injury report,Health impact,2,1,2,Control selection after investigation,HSE,Qualified review; private reporting,Escalated (simulation)
+H08,Unknown reported hazard,Uncertain,1,1,1,Assessment before control selection,HSE,Clarify hazard with workers,Escalated (simulation)

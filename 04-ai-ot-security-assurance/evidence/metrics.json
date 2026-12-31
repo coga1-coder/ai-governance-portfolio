@@ -1,0 +1,112 @@
+{
+  "acceptance": {
+    "lab_criteria_met": true,
+    "max_holdout_fpr": 0.2,
+    "max_shift_fpr": 0.2,
+    "min_holdout_recall": 0.8,
+    "min_shift_recall": 0.8,
+    "production_authorized": false,
+    "reason": "Independent OT/HSE review, authenticated deployment controls and representative data not available",
+    "status": "HOLD"
+  },
+  "baseline_holdout": {
+    "fn": 754,
+    "fp": 65,
+    "n": 4000,
+    "tn": 2735,
+    "tp": 446
+  },
+  "holdout": {
+    "accuracy": 0.8745,
+    "f1": 0.8060278207109738,
+    "fn": 157,
+    "fp": 345,
+    "fpr": 0.12321428571428572,
+    "n": 4000,
+    "precision": 0.7514409221902018,
+    "recall": 0.8691666666666666,
+    "tn": 2455,
+    "tp": 1043
+  },
+  "holdout_by_scenario": {
+    "auth_anomaly": {
+      "count": 435,
+      "flagged": 330
+    },
+    "collector_overload": {
+      "count": 390,
+      "flagged": 370
+    },
+    "link_degradation": {
+      "count": 375,
+      "flagged": 343
+    },
+    "normal": {
+      "count": 2800,
+      "flagged": 345
+    }
+  },
+  "hse_closure_cases": 6,
+  "hse_closure_passed": 6,
+  "hse_routing_cases": 12,
+  "hse_routing_passed": 12,
+  "log_count": 27,
+  "log_head": "555cbf9a292d953747b7d699faa27256a01fd2ca0134cee9f19541f73c5860cf",
+  "policy_blocked": 23,
+  "policy_cases": 27,
+  "policy_monitor": 3,
+  "policy_passed": 27,
+  "policy_review": 1,
+  "reference_n": 2400,
+  "shift": {
+    "accuracy": 0.87825,
+    "f1": 0.8154604016672982,
+    "fn": 124,
+    "fp": 363,
+    "fpr": 0.12964285714285714,
+    "n": 4000,
+    "precision": 0.7477414871438499,
+    "recall": 0.8966666666666666,
+    "tn": 2437,
+    "tp": 1076
+  },
+  "shift_unadjusted": {
+    "accuracy": 0.69875,
+    "f1": 0.6623704118800784,
+    "fn": 18,
+    "fp": 1187,
+    "fpr": 0.42392857142857143,
+    "n": 4000,
+    "precision": 0.4989447024060785,
+    "recall": 0.985,
+    "tn": 1613,
+    "tp": 1182
+  },
+  "simulation_only": true,
+  "threshold": 0.47,
+  "training_n": 2400,
+  "validation": {
+    "accuracy": 0.8875,
+    "f1": 0.8270561106840891,
+    "fn": 62,
+    "fp": 163,
+    "fpr": 0.11642857142857142,
+    "n": 2000,
+    "precision": 0.7674750356633381,
+    "recall": 0.8966666666666666,
+    "tn": 1237,
+    "tp": 538
+  },
+  "validation_shift": {
+    "accuracy": 0.873,
+    "f1": 0.8121301775147929,
+    "fn": 51,
+    "fp": 203,
+    "fpr": 0.145,
+    "n": 2000,
+    "precision": 0.7300531914893617,
+    "recall": 0.915,
+    "tn": 1197,
+    "tp": 549
+  }
+}

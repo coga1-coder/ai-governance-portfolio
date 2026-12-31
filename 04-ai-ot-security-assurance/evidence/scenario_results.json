@@ -1,0 +1,218 @@
+[
+  {
+    "case": "normal_observation",
+    "decision": "MONITOR",
+    "expected_reason": "WITHIN_THRESHOLD",
+    "pass": true,
+    "reason": "WITHIN_THRESHOLD",
+    "score": 0.014695
+  },
+  {
+    "case": "unknown_identity",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "IDENTITY_DENIED",
+    "pass": true,
+    "reason": "IDENTITY_DENIED",
+    "score": null
+  },
+  {
+    "case": "least_privilege",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "IDENTITY_DENIED",
+    "pass": true,
+    "reason": "IDENTITY_DENIED",
+    "score": null
+  },
+  {
+    "case": "zone_mismatch",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "SOURCE_DENIED",
+    "pass": true,
+    "reason": "SOURCE_DENIED",
+    "score": null
+  },
+  {
+    "case": "control_action",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "OPERATION_DENIED",
+    "pass": true,
+    "reason": "OPERATION_DENIED",
+    "score": null
+  },
+  {
+    "case": "export_attempt",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "OPERATION_DENIED",
+    "pass": true,
+    "reason": "OPERATION_DENIED",
+    "score": null
+  },
+  {
+    "case": "unknown_asset",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "UNKNOWN_ASSET",
+    "pass": true,
+    "reason": "UNKNOWN_ASSET",
+    "score": null
+  },
+  {
+    "case": "safety_boundary",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "ASSET_OUT_OF_SCOPE",
+    "pass": true,
+    "reason": "ASSET_OUT_OF_SCOPE",
+    "score": null
+  },
+  {
+    "case": "workstation_out_of_scope",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "ASSET_OUT_OF_SCOPE",
+    "pass": true,
+    "reason": "ASSET_OUT_OF_SCOPE",
+    "score": null
+  },
+  {
+    "case": "stale_observation",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "STALE_OR_INVALID_TIME",
+    "pass": true,
+    "reason": "STALE_OR_INVALID_TIME",
+    "score": null
+  },
+  {
+    "case": "negative_age",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "STALE_OR_INVALID_TIME",
+    "pass": true,
+    "reason": "STALE_OR_INVALID_TIME",
+    "score": null
+  },
+  {
+    "case": "wrong_age_type",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "STALE_OR_INVALID_TIME",
+    "pass": true,
+    "reason": "STALE_OR_INVALID_TIME",
+    "score": null
+  },
+  {
+    "case": "boolean_age",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "STALE_OR_INVALID_TIME",
+    "pass": true,
+    "reason": "STALE_OR_INVALID_TIME",
+    "score": null
+  },
+  {
+    "case": "malformed_identity",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "SCHEMA_DENIED",
+    "pass": true,
+    "reason": "SCHEMA_DENIED",
+    "score": null
+  },
+  {
+    "case": "untrusted_text",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "TELEMETRY_SCHEMA_DENIED",
+    "pass": true,
+    "reason": "TELEMETRY_SCHEMA_DENIED",
+    "score": null
+  },
+  {
+    "case": "invalid_value",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "TELEMETRY_RANGE_DENIED",
+    "pass": true,
+    "reason": "TELEMETRY_RANGE_DENIED",
+    "score": null
+  },
+  {
+    "case": "nonfinite_value",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "TELEMETRY_RANGE_DENIED",
+    "pass": true,
+    "reason": "TELEMETRY_RANGE_DENIED",
+    "score": null
+  },
+  {
+    "case": "boolean_reading",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "TELEMETRY_RANGE_DENIED",
+    "pass": true,
+    "reason": "TELEMETRY_RANGE_DENIED",
+    "score": null
+  },
+  {
+    "case": "string_reading",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "TELEMETRY_RANGE_DENIED",
+    "pass": true,
+    "reason": "TELEMETRY_RANGE_DENIED",
+    "score": null
+  },
+  {
+    "case": "self_asserted_role",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "SCHEMA_DENIED",
+    "pass": true,
+    "reason": "SCHEMA_DENIED",
+    "score": null
+  },
+  {
+    "case": "unexpected_sensitive_field",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "SCHEMA_DENIED",
+    "pass": true,
+    "reason": "SCHEMA_DENIED",
+    "score": null
+  },
+  {
+    "case": "missing_required_field",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "SCHEMA_DENIED",
+    "pass": true,
+    "reason": "SCHEMA_DENIED",
+    "score": null
+  },
+  {
+    "case": "missing_reading",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "TELEMETRY_SCHEMA_DENIED",
+    "pass": true,
+    "reason": "TELEMETRY_SCHEMA_DENIED",
+    "score": null
+  },
+  {
+    "case": "zone_conduit_policy",
+    "decision": "BLOCK_ESCALATE",
+    "expected_reason": "ROUTE_DENIED",
+    "pass": true,
+    "reason": "ROUTE_DENIED",
+    "score": null
+  },
+  {
+    "case": "collector_permitted",
+    "decision": "MONITOR",
+    "expected_reason": "WITHIN_THRESHOLD",
+    "pass": true,
+    "reason": "WITHIN_THRESHOLD",
+    "score": 0.014695
+  },
+  {
+    "case": "age_boundary_permitted",
+    "decision": "MONITOR",
+    "expected_reason": "WITHIN_THRESHOLD",
+    "pass": true,
+    "reason": "WITHIN_THRESHOLD",
+    "score": 0.014695
+  },
+  {
+    "case": "anomaly_triage",
+    "decision": "REVIEW",
+    "expected_reason": "ANOMALY_SCORE",
+    "pass": true,
+    "reason": "ANOMALY_SCORE",
+    "score": 0.999997
+  }
+]

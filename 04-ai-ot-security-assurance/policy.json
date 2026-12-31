@@ -1,0 +1,84 @@
+{
+  "version": "1.1",
+  "description": "Local decision policy; simulated identities and zones, no network or machine interfaces",
+  "identities": {
+    "soc-reader": {
+      "role": "analyst",
+      "zones": [
+        "ANALYTICS"
+      ]
+    },
+    "ot-collector": {
+      "role": "collector",
+      "zones": [
+        "OT_DMZ"
+      ]
+    },
+    "guest": {
+      "role": "viewer",
+      "zones": [
+        "ENTERPRISE_IT"
+      ]
+    }
+  },
+  "allowed_roles": [
+    "analyst",
+    "collector"
+  ],
+  "allowed_operations": [
+    "READ_TELEMETRY"
+  ],
+  "allowed_routes": [
+    [
+      "ANALYTICS",
+      "OT_CELL"
+    ],
+    [
+      "ANALYTICS",
+      "OT_DMZ"
+    ],
+    [
+      "ANALYTICS",
+      "ANALYTICS"
+    ],
+    [
+      "OT_DMZ",
+      "OT_CELL"
+    ]
+  ],
+  "max_age_seconds": 120,
+  "feature_ranges": {
+    "event_rate": [
+      0,
+      300
+    ],
+    "retry_pct": [
+      0,
+      100
+    ],
+    "auth_failures": [
+      0,
+      50
+    ],
+    "jitter_ms": [
+      0,
+      1000
+    ],
+    "cpu_pct": [
+      0,
+      100
+    ],
+    "missing_pct": [
+      0,
+      100
+    ]
+  },
+  "required_fields": [
+    "identity",
+    "source_zone",
+    "asset",
+    "operation",
+    "age_seconds",
+    "telemetry"
+  ]
+}
