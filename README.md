@@ -1,15 +1,22 @@
 # AI Governance Portfolio
 
-Independent, AI-assisted portfolio covering AI governance, cybersecurity, operational technology (OT), privacy, HSE and enterprise GRC. Four project tracks, including Fulfillment Shield and Boundary AI Security Engineering. Updated January 1, 2027.
+Independent, AI-assisted portfolio covering AI governance, cybersecurity, operational technology (OT), privacy, HSE and enterprise GRC. Five project tracks, including Fulfillment Shield, Boundary AI Security Engineering and AgentSentinel. Updated January 1, 2027.
 
 ## Projects at a glance
 
 | Project | Key deliverables | Deployment recommendation |
 |---|---|---|
+| [06 — AgentSentinel: enterprise agentic AI GRC](06-agentsentinel-ai-grc/) | AWS AgentCore public-document vendor assessment, agent inventory, least-privilege policy lab, risk register and executive assurance brief | Local synthetic policy tests pass; production HOLD pending customer evidence |
 | [05 — Boundary: AI security engineering & assurance](05-boundary-ai-security/) | Trained prompt-risk classifier, real public benchmark evaluation, authenticated HTTP gateway, independent authorization, local LLM adapter and browser/LLM CI checks | Portfolio lab; production HOLD; see Actions for browser/model evidence |
 | [04 — Fulfillment Shield: AI, IT/OT cybersecurity, HSE & GRC](04-ai-ot-security-assurance/) | Recorded physical testbed benchmark, actual CISA KEV triage, public industrial incident assurance case, simulation controls and GRC program | HOLD — recorded-data acceptance thresholds not met; independent review pending |
 | [01 — AI privacy and data training](01-playstation-privacy/) | Public-document PlayStation privacy review, 7-risk register, draft DPIA, consent-control prototype | HOLD pending operational evidence, legal review and validated safeguards |
 | [02 — Hiring AI governance and fairness readiness](02-hiring-ai/) | Fictional screening scenario, 6-risk register, 200-record synthetic fairness analysis, proposed approval gates | HOLD pending independent review, job-validity and production controls |
+
+## 06 — AgentSentinel: enterprise agentic AI governance & security assurance
+
+[Start here](06-agentsentinel-ai-grc/README.md) · [Executive brief](06-agentsentinel-ai-grc/BOARD_BRIEF.md) · [Vendor diligence](06-agentsentinel-ai-grc/vendor_assessment.csv) · [Executed test evidence](06-agentsentinel-ai-grc/evidence/validation.json).
+
+Document-based AWS Bedrock AgentCore vendor assessment with six agent inventory entries (one existing portfolio lab and five proposed workloads), 12 mandatory vendor/customer evidence gates and 10 scenario risks. Executed 25 unit tests and 4,032 synthetic authorization cases with zero mismatches against the expected-grant oracle. Local policy reference only; no AWS deployment. Production HOLD.
 
 ## 05 — Boundary: AI security engineering & assurance
 

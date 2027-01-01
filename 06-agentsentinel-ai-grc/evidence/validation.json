@@ -1,0 +1,18 @@
+{
+  "scope": "offline synthetic request matrix; no cloud deployment or model inference",
+  "unit_tests": 25,
+  "unit_failures": 0,
+  "unit_errors": 0,
+  "matrix": {
+    "cases": 4032,
+    "allow": 12,
+    "unexpected_allow": 0,
+    "unexpected_deny": 0,
+    "deny": 4020
+  },
+  "inventory_entries": 6,
+  "vendor_questions": 12,
+  "mandatory_vendor_gates_open": 12,
+  "scenario_risks": 10,
+  "release_decision": "HOLD: production evidence missing"
+}

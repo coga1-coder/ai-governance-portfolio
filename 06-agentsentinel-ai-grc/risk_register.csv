@@ -1,0 +1,11 @@
+id,scenario,impact,likelihood,severity,owner,treatment,local_evidence,remaining_gate
+R01,Agent crosses another agent's permission boundary,5,4,20,Identity lead,Unique principal and resource allowlist,test_cross_agent_principal;test_positive_scopes,Verify deployed identity
+R02,Operator changes enforcement to log-only,5,3,15,Cloud security lead,Reject non-enforcing state,test_log_only;test_unknown_mode,Detect configuration drift and prevent bypass
+R03,Agent requests forbidden physical or employment action,5,3,15,OT and HR leads,Explicit deny regardless of recommendation,test_explicit_deny,Validate separate actuation and decision systems
+R04,Copied approval authorizes repeat submission,4,4,16,AppSec lead,Bound single-use approval and atomic consumption,test_gated_single_use;test_concurrent_replay,Durable cross-node atomic approvals
+R05,Agent submits a sensitive or unlisted resource,5,4,20,Privacy lead,Exact allowlist and default deny,test_approval_bound_to_resource;test_invalid_requests,Validate normalized production resource IDs
+R06,Revoked or suspended workload stays active,4,3,12,Identity lead,Fail closed on untrusted or suspended identity,test_suspended_agent;test_unauthenticated,Prove actual identity revocation propagation
+R07,Untrusted prompt requests expanded tool authority,4,4,16,AI security lead,Separate model generation from authorization,test_injection_treated_as_unknown_tool,Live provider integration and indirect injection evaluation
+R08,Logs disclose sensitive content,4,3,12,Privacy lead,Redaction and access control design only,NOT_TESTED,Log pipeline and retention verification
+R09,Gateway policy bypassed by direct backend,5,3,15,Network lead,Route isolation design only,NOT_TESTED,Network path and backend auth verification
+R10,Third-party contract or region does not meet requirements,4,3,12,Vendor risk lead,Procurement and legal review,NOT_TESTED,Signed terms and regional evidence

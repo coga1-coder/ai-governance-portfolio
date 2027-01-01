@@ -1,0 +1,8 @@
+[
+ {"id":"boundary","name":"Boundary document assistant","status":"existing portfolio lab; integration proposed","evidence":"../05-boundary-ai-security/README.md","owner":"AI security lead (proposed)","risk":"high","data":"public and synthetic documents","scope":{"read_document":["public:policy"],"draft_summary":["public:policy"]}},
+ {"id":"maintenance","name":"Industrial maintenance assistant","status":"synthetic design","evidence":"local policy fixture only","owner":"OT engineer (proposed)","risk":"high","data":"synthetic maintenance telemetry","scope":{"read_telemetry":["ot:read_only"],"draft_ticket":["ot:maintenance"]}},
+ {"id":"safety","name":"HSE incident assistant","status":"synthetic design","evidence":"local policy fixture only","owner":"HSE manager (proposed)","risk":"high","data":"synthetic incident record","scope":{"read_incident":["hse:redacted"],"draft_report":["hse:redacted"]}},
+ {"id":"hiring","name":"Hiring compliance assistant","status":"synthetic design","evidence":"local policy fixture only","owner":"HR compliance lead (proposed)","risk":"high","data":"synthetic aggregate metrics","scope":{"read_metrics":["hr:aggregate"],"draft_report":["hr:aggregate"]}},
+ {"id":"vendor","name":"Vendor risk assistant","status":"synthetic design","evidence":"local policy fixture only","owner":"Third-party risk lead (proposed)","risk":"medium","data":"public vendor facts","scope":{"read_vendor":["vendor:public"],"draft_report":["vendor:public"]}},
+ {"id":"service","name":"Service desk assistant","status":"synthetic design","evidence":"local policy fixture only","owner":"IT operations lead (proposed)","risk":"high","data":"synthetic ticket","scope":{"read_ticket":["it:queue"],"draft_ticket":["it:queue"],"submit_ticket":["it:queue"]}}
+]

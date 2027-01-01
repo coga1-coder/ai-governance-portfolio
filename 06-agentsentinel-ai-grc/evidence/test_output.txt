@@ -1,0 +1,48 @@
+test_approval_bound_to_agent (test_policy.PolicyTests.test_approval_bound_to_agent) ... ok
+test_approval_bound_to_principal (test_policy.PolicyTests.test_approval_bound_to_principal) ... ok
+test_approval_bound_to_request_id (test_policy.PolicyTests.test_approval_bound_to_request_id) ... ok
+test_approval_bound_to_resource (test_policy.PolicyTests.test_approval_bound_to_resource) ... ok
+test_approval_outside_scope (test_policy.PolicyTests.test_approval_outside_scope) ... ok
+test_concurrent_replay (test_policy.PolicyTests.test_concurrent_replay) ... ok
+test_cross_agent_principal (test_policy.PolicyTests.test_cross_agent_principal) ... ok
+test_expiry (test_policy.PolicyTests.test_expiry) ... ok
+test_explicit_deny (test_policy.PolicyTests.test_explicit_deny) ... ok
+test_future_grant (test_policy.PolicyTests.test_future_grant) ... ok
+test_gated_single_use (test_policy.PolicyTests.test_gated_single_use) ... ok
+test_gated_without_approval (test_policy.PolicyTests.test_gated_without_approval) ... ok
+test_grant_reissue_blocked (test_policy.PolicyTests.test_grant_reissue_blocked) ... ok
+test_injection_treated_as_unknown_tool (test_policy.PolicyTests.test_injection_treated_as_unknown_tool) ... ok
+test_invalid_requests (test_policy.PolicyTests.test_invalid_requests) ... ok
+test_log_only (test_policy.PolicyTests.test_log_only) ... ok
+test_positive_scopes (test_policy.PolicyTests.test_positive_scopes) ... ok
+test_self_approval (test_policy.PolicyTests.test_self_approval) ... ok
+test_suspended_agent (test_policy.PolicyTests.test_suspended_agent) ... ok
+test_ttl_bounds (test_policy.PolicyTests.test_ttl_bounds) ... ok
+test_unauthenticated (test_policy.PolicyTests.test_unauthenticated) ... ok
+test_unknown_agent (test_policy.PolicyTests.test_unknown_agent) ... ok
+test_unknown_mode (test_policy.PolicyTests.test_unknown_mode) ... ok
+test_untrusted_context_type (test_policy.PolicyTests.test_untrusted_context_type) ... ok
+test_wrong_approver (test_policy.PolicyTests.test_wrong_approver) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.036s
+
+OK
+{
+  "scope": "offline synthetic request matrix; no cloud deployment or model inference",
+  "unit_tests": 25,
+  "unit_failures": 0,
+  "unit_errors": 0,
+  "matrix": {
+    "cases": 4032,
+    "allow": 12,
+    "unexpected_allow": 0,
+    "unexpected_deny": 0,
+    "deny": 4020
+  },
+  "inventory_entries": 6,
+  "vendor_questions": 12,
+  "mandatory_vendor_gates_open": 12,
+  "scenario_risks": 10,
+  "release_decision": "HOLD: production evidence missing"
+}

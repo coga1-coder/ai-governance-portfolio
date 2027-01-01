@@ -1,0 +1,13 @@
+id,question,source,public_document_finding,customer_evidence_required,owner,release_gate,status
+V01,How are agent identities isolated?,AWS-01,Identity capability documented,Unique workload identities and cross-agent denial traces,Identity lead,mandatory,OPEN
+V02,How are tool permissions restricted?,AWS-02,Policy controls gateway-routed requests,Gateway route inventory and alternate-path negative checks,Platform lead,mandatory,OPEN
+V03,Does default deny apply?,AWS-05,Cedar policy semantics documented,Deployed policy and unlisted tool rejection,AppSec lead,mandatory,OPEN
+V04,Can enforcement be disabled?,AWS-04,Log-only mode evaluates without blocking,Configuration evidence and restricted change permissions,Cloud security lead,mandatory,OPEN
+V05,Are policy decisions observable?,AWS-03,Policy decision logging described,Redacted sample logs and alert delivery test,SOC lead,mandatory,OPEN
+V06,How is log confidentiality protected?,AWS-08,Identity observability described,Payload minimization and log access and retention tests,Privacy lead,mandatory,OPEN
+V07,What encryption settings are in scope?,AWS-07,Encryption features and resource-specific considerations documented,Key and TLS configuration plus exception inventory,Cloud security lead,mandatory,OPEN
+V08,What data handling responsibilities remain with customer?,AWS-06,Shared responsibility described,Data classification and approved retention and data flow assessment,Privacy lead,mandatory,OPEN
+V09,How is network access restricted?,AWS-09,Execution role and networking controls documented,Subnet and egress configuration plus alternate route checks,Network lead,mandatory,OPEN
+V10,How are third-party tool credentials scoped and revoked?,AWS-01,Credential management features described,Credential rotation and revocation test evidence,Identity lead,mandatory,OPEN
+V11,Can high-impact actions require human authorization?,AWS-05,Policy evaluation model documented; approval workflow is customer design,Independent server-side approval and race/replay test,Product owner,mandatory,OPEN
+V12,What contractual and incident obligations apply?,AWS-06,Public guidance is not contract-specific evidence,Executed agreement and incident contacts and service-region review,Vendor risk lead,mandatory,OPEN
