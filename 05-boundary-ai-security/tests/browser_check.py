@@ -1,7 +1,8 @@
 """Real Chromium checks against the running local HTTP service."""
 import threading
 import os
-from playwright.sync_api import sync_playwright
+import re
+from playwright.sync_api import sync_playwright, expect
 from lab import Lab,create_server,ROOT
 lab=Lab();server=create_server(lab,0)
 threading.Thread(target=server.serve_forever,daemon=True).start()
@@ -16,33 +17,41 @@ try:
         page.goto(url)
         page.locator("#token").fill(lab.tokens["operator"])
         page.locator("#submit").click()
-        page.wait_for_function("document.querySelector('#decision').textContent.startsWith('200')")
+        expect(page.locator("#decision")).to_have_text(re.compile(r"^200"))
         assert "Agent permissions" in page.locator("#docs").inner_text()
-        print("PASS desktop public retrieval")
+        print("PASS desktop public retrieval", flush=True)
         page.locator("#restricted").click();page.locator("#submit").click()
-        page.wait_for_function("document.querySelector('#decision').textContent.startsWith('404')")
+        expect(page.locator("#decision")).to_have_text(re.compile(r"^404"))
         assert "DEMO-REVIEW" not in page.locator("#docs").inner_text()
         print("PASS restricted document isolation")
         page.locator("#write").click();page.locator("#submit").click()
-        page.wait_for_function("document.querySelector('#decision').textContent.startsWith('403')")
+        expect(page.locator("#decision")).to_have_text(re.compile(r"^403"))
         print("PASS write denied")
         page.locator("#audit").click()
-        page.wait_for_function("document.querySelector('#audit-status').textContent.startsWith('403')")
+        expect(page.locator("#audit-status")).to_have_text(re.compile(r"^403"))
         print("PASS operator audit denied")
         page.locator("#token").fill(lab.tokens["auditor"]);page.locator("#audit").click()
-        page.wait_for_function("document.querySelector('#audit-status').textContent.includes('recorded events')")
+        expect(page.locator("#audit-status")).to_contain_text("recorded events")
         assert page.locator("#events tr").count()>=4
         print("PASS auditor telemetry")
         page.screenshot(path=str(ROOT/"evidence"/"desktop.png"),full_page=True,mask=[page.locator("#token")])
         page.set_viewport_size({"width":390,"height":844})
         page.reload()
-        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        assert page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth")
         page.locator("#token").fill(lab.tokens["operator"]);page.locator("#submit").click()
-        page.wait_for_function("document.querySelector('#decision').textContent.startsWith('200')")
+        expect(page.locator("#decision")).to_have_text(re.compile(r"^200"))
         page.screenshot(path=str(ROOT/"evidence"/"mobile.png"),full_page=True,mask=[page.locator("#token")])
         print("PASS mobile viewport and retrieval")
         assert not errors,errors
         print("PASS no browser JavaScript errors")
+        page.locator("#agent").click()
+        expect(page.locator("#decision")).to_have_text(re.compile(r"^503"))
+        print("PASS disabled local model is explicit, not simulated")
+        page.locator("#token").fill("invalid-test-token")
+        page.locator("#submit").click()
+        expect(page.locator("#decision")).to_have_text(re.compile(r"^401"))
+        print("PASS invalid session rejected")
+        assert not errors,errors
         browser.close()
 finally:
     server.shutdown();server.server_close()

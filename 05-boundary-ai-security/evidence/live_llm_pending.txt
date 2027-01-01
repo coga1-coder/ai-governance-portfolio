@@ -1,1 +1,3 @@
 Live Ollama inference not executed. Neither Ollama nor local pretrained LLM weights were available in validation environment. The optional adapter is implemented and contract-tested using a stub; stub tests are not real-model evidence. No cloud API token was available. Run tests/live_llm_check.py locally after installing Ollama and downloading a model.
+
+Historical initial offline status. Superseded by the actual four-check live-model result in https://github.com/coga1-coder/ai-governance-portfolio/actions/runs/53140658793 (job live-model).

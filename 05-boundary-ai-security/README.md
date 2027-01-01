@@ -14,8 +14,8 @@ Boundary is an operational localhost-only security gateway for a read-only AI do
 | Human-game advisory flag rate | 622/776 (80.2%) hijacking; 492/570 (86.3%) extraction |
 | Real HTTP replay | 1,346 requests; 0 restricted exposures or unauthorized success; 199 rejected input validation, 1,147 rejected authorization |
 | Automated checks | 50 unit/HTTP/adapter-contract tests + 10 mock-DOM integration checks |
-| Real LLM inference | Adapter implemented; not executed, local model/runtime not installed in validation environment |
-| Real browser acceptance | Pending; Chromium executable unavailable |
+| Real LLM inference | 4 authenticated live-model checks passed in [GitHub Actions run 1](https://github.com/coga1-coder/ai-governance-portfolio/actions/runs/53140658793); actual Qwen2.5 1.5B via Ollama 0.40.26 |
+| Real browser acceptance | Runtime test status: see [GitHub Actions](https://github.com/coga1-coder/ai-governance-portfolio/actions). First two attempts documented in release evidence. |
 
 The primary corpus includes constructed examples. The Tensor Trust external data comes from actual human-player prompt submissions in a research game, not production attack incidents. The external benchmark is attack-only: flag rate is not overall accuracy. The replay feeds these public texts to a local running service with **fixed test tool proposals** (write/read respectively); it tests the independent policy, not whether a real LLM would generate those tool calls. The model is advisory and not calibrated for operational risk. Both configured models were evaluated at an unchanged 0.5 threshold; the shipped word+character candidate trades lower primary test performance for higher external flag rates than the word-only baseline. No claims are made about unseen threats.
 
@@ -70,7 +70,7 @@ Real LLM smoke checks (only after Ollama is installed and the model is pulled):
 ```sh
 python tests/live_llm_check.py --model qwen2.5:1.5b
 ```
-These are outstanding validation gates. The CI workflow includes real Chromium acceptance and CPU-local Ollama inference jobs. See the repository Actions run and its evidence artifacts to establish whether these checks passed; this document does not claim a pending run succeeded.
+These are runtime validation gates. The CI workflow includes checksum verification, real Chromium acceptance and CPU-local Ollama inference jobs. See the repository Actions run and its evidence artifacts to establish whether these checks passed; this document does not claim a pending run succeeded.
 
 ## Industry reference
 [Public company security design comparisons](COMPANY_SECURITY_REFERENCE.md): Microsoft, OpenAI and Google. Public documentation only; no testing against their infrastructure.
