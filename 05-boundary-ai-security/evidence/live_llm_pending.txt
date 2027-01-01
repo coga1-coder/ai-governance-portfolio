@@ -1,0 +1,1 @@
+Live Ollama inference not executed. Neither Ollama nor local pretrained LLM weights were available in validation environment. The optional adapter is implemented and contract-tested using a stub; stub tests are not real-model evidence. No cloud API token was available. Run tests/live_llm_check.py locally after installing Ollama and downloading a model.

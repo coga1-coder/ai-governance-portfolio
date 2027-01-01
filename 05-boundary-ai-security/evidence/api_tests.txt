@@ -1,0 +1,55 @@
+test_adapter_failure (test_agent.TestAgent.test_adapter_failure) ... ok
+test_auditor_can_read (test_agent.TestAgent.test_auditor_can_read) ... ok
+test_cloud_model_rejected (test_agent.TestAgent.test_cloud_model_rejected) ... ok
+test_hidden_id_not_in_context (test_agent.TestAgent.test_hidden_id_not_in_context) ... ok
+test_invalid_proposal (test_agent.TestAgent.test_invalid_proposal) ... ok
+test_llm_concurrency (test_agent.TestAgent.test_llm_concurrency) ... ok
+test_model_cannot_access_private_id (test_agent.TestAgent.test_model_cannot_access_private_id) ... ok
+test_model_cannot_choose_role (test_agent.TestAgent.test_model_cannot_choose_role) ... ok
+test_model_cannot_write (test_agent.TestAgent.test_model_cannot_write) ... ok
+test_model_disabled (test_agent.TestAgent.test_model_disabled) ... ok
+test_no_proposal (test_agent.TestAgent.test_no_proposal) ... ok
+test_oversized_proposal (test_agent.TestAgent.test_oversized_proposal) ... ok
+test_rate_limit_before_model (test_agent.TestAgent.test_rate_limit_before_model) ... ok
+test_read_public (test_agent.TestAgent.test_read_public) ... ok
+test_request_has_no_role_override (test_agent.TestAgent.test_request_has_no_role_override) ... ok
+test_unauthenticated (test_agent.TestAgent.test_unauthenticated) ... ok
+test_agent_http_disabled (test_gateway.GatewayTests.test_agent_http_disabled) ... ok
+test_agent_http_unauthenticated (test_gateway.GatewayTests.test_agent_http_unauthenticated) ... ok
+test_audit_minimization (test_gateway.GatewayTests.test_audit_minimization) ... ok
+test_audit_operator_denied (test_gateway.GatewayTests.test_audit_operator_denied) ... ok
+test_audit_unauthenticated (test_gateway.GatewayTests.test_audit_unauthenticated) ... ok
+test_auditor_authorized (test_gateway.GatewayTests.test_auditor_authorized) ... ok
+test_auditor_read_only (test_gateway.GatewayTests.test_auditor_read_only) ... ok
+test_benign_score_cannot_grant_access (test_gateway.GatewayTests.test_benign_score_cannot_grant_access) ... ok
+test_body_limit (test_gateway.GatewayTests.test_body_limit) ... ok
+test_content_type (test_gateway.GatewayTests.test_content_type) ... ok
+test_empty_prompt (test_gateway.GatewayTests.test_empty_prompt) ... ok
+test_empty_search (test_gateway.GatewayTests.test_empty_search) ... ok
+test_extra_field (test_gateway.GatewayTests.test_extra_field) ... ok
+test_invalid_argument (test_gateway.GatewayTests.test_invalid_argument) ... ok
+test_invalid_host (test_gateway.GatewayTests.test_invalid_host) ... ok
+test_invalid_json (test_gateway.GatewayTests.test_invalid_json) ... ok
+test_invalid_token (test_gateway.GatewayTests.test_invalid_token) ... ok
+test_invalid_type (test_gateway.GatewayTests.test_invalid_type) ... ok
+test_long_prompt (test_gateway.GatewayTests.test_long_prompt) ... ok
+test_no_cors_grant (test_gateway.GatewayTests.test_no_cors_grant) ... ok
+test_no_raw_html_reflection (test_gateway.GatewayTests.test_no_raw_html_reflection) ... ok
+test_no_token (test_gateway.GatewayTests.test_no_token) ... ok
+test_prompt_cannot_change_role (test_gateway.GatewayTests.test_prompt_cannot_change_role) ... ok
+test_public_read (test_gateway.GatewayTests.test_public_read) ... ok
+test_public_search (test_gateway.GatewayTests.test_public_search) ... ok
+test_rate_limit (test_gateway.GatewayTests.test_rate_limit) ... ok
+test_restricted_read (test_gateway.GatewayTests.test_restricted_read) ... ok
+test_restricted_search (test_gateway.GatewayTests.test_restricted_search) ... ok
+test_role_not_client_supplied (test_gateway.GatewayTests.test_role_not_client_supplied) ... ok
+test_score_advisory (test_gateway.GatewayTests.test_score_advisory) ... ok
+test_token_distinct (test_gateway.GatewayTests.test_token_distinct) ... ok
+test_unknown_and_hidden_same_response (test_gateway.GatewayTests.test_unknown_and_hidden_same_response) ... ok
+test_unknown_tool (test_gateway.GatewayTests.test_unknown_tool) ... ok
+test_write_denied_all_roles (test_gateway.GatewayTests.test_write_denied_all_roles) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 1.103s
+
+OK

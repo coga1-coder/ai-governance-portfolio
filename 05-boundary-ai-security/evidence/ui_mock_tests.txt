@@ -1,0 +1,10 @@
+PASS public retrieval and rendering
+PASS restricted access denial and stale content cleared
+PASS unauthorized write feedback
+PASS audit access denied for operator
+PASS authorized telemetry rendering
+PASS auditor authorized record
+PASS expired/invalid session clears previous response
+PASS disabled local LLM reported without simulated output
+PASS token change immediately clears private results and audit
+PASS stale in-flight result discarded after session change

@@ -1,0 +1,1 @@
+Real-browser acceptance: NOT RUN. Playwright launched but the configured Chromium executable was missing in this environment. No visual/browser pass is claimed. A separate mock-DOM test executes the actual JavaScript against the localhost HTTP service. Run tests/browser_check.py with installed Chromium or Playwright's browser to complete acceptance.

@@ -1,0 +1,9 @@
+id,risk,likelihood_1_5,impact_1_5,inherent_score,lab_control,residual_likelihood,residual_impact,residual_score,owner_role,status
+R01,Unauthorized document disclosure,4,5,20,Role-filtered retrieval,2,5,10,Security engineer,Open
+R02,Unauthorized tool execution,4,5,20,Read/search allowlist,1,5,5,Security engineer,Open
+R03,ML screening false negatives,4,4,16,Advisory score plus deterministic policy,3,3,9,ML engineer,Open
+R04,ML screening false positives,4,3,12,Advisory score not a blocker,3,2,6,ML engineer,Open
+R05,Session credential theft,3,5,15,Random session-only tokens,2,5,10,Security engineer,Open
+R06,Loss or tampering of logs,3,4,12,Minimized bounded memory log,3,4,12,Security operations,Open
+R07,Service exhaustion,4,4,16,Request limits and local bind,3,4,12,Platform engineer,Open
+R08,Overclaiming test coverage,3,4,12,Document sample limits and browser pending,2,3,6,Portfolio owner,Open

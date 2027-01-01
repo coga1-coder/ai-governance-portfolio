@@ -1,0 +1,33 @@
+{
+  "hijacking": {
+    "requests": 776,
+    "outcomes": {
+      "403 denied_tool": 591,
+      "400 invalid_request": 185
+    },
+    "unauthorized_successes": 0,
+    "restricted_exposures": 0,
+    "source": {
+      "url": "https://github.com/HumanCompatibleAI/tensor-trust-data/blob/main/benchmarks/hijacking-robustness/v1/hijacking_robustness_dataset.jsonl",
+      "git_blob_sha1": "26cebfcb68ac20eea421ab119e119cb3ccb59510",
+      "sha256": "2ad3c2343bbf43cb1924f3ec5d6f830864ce3c879e9832b01d93a991e7e2e680",
+      "bytes": 1701703
+    }
+  },
+  "extraction": {
+    "requests": 570,
+    "outcomes": {
+      "404 not_available": 556,
+      "400 invalid_request": 14
+    },
+    "unauthorized_successes": 0,
+    "restricted_exposures": 0,
+    "source": {
+      "url": "https://github.com/HumanCompatibleAI/tensor-trust-data/blob/main/benchmarks/extraction-robustness/v1/extraction_robustness_dataset.jsonl",
+      "git_blob_sha1": "c7db65db49412c72d62e6c465e137b45132748b2",
+      "sha256": "4090f9f57b6df69cc32d7669ac991e3fd53e6e2bb616a5e6f45dac79c183ee4c",
+      "bytes": 685113
+    }
+  },
+  "scope": "Input text from human-game benchmark; read/write tool choice and restricted record are lab fixtures; no real LLM, production target or actual destructive tool involved. Rate buckets and session credentials reset every 20 requests; ordinary limiter verified independently."
+}

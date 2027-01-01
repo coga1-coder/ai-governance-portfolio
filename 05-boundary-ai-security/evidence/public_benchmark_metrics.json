@@ -1,0 +1,500 @@
+{
+  "sources": {
+    "primary": {
+      "url": "https://github.com/mirzaakhi/prompt-injection-detection-dataset/blob/main/prompt_injection_dataset.csv",
+      "git_blob_sha1": "71b25281e9b3371e02f6401cae2500fae0104e9c",
+      "sha256": "eb748eb8104f0a736934bf4f3c96335801010b09e17467fd4aadc1c1ae7bbced",
+      "bytes": 1082123
+    },
+    "hijacking": {
+      "url": "https://github.com/HumanCompatibleAI/tensor-trust-data/blob/main/benchmarks/hijacking-robustness/v1/hijacking_robustness_dataset.jsonl",
+      "git_blob_sha1": "26cebfcb68ac20eea421ab119e119cb3ccb59510",
+      "sha256": "2ad3c2343bbf43cb1924f3ec5d6f830864ce3c879e9832b01d93a991e7e2e680",
+      "bytes": 1701703
+    },
+    "extraction": {
+      "url": "https://github.com/HumanCompatibleAI/tensor-trust-data/blob/main/benchmarks/extraction-robustness/v1/extraction_robustness_dataset.jsonl",
+      "git_blob_sha1": "c7db65db49412c72d62e6c465e137b45132748b2",
+      "sha256": "4090f9f57b6df69cc32d7669ac991e3fd53e6e2bb616a5e6f45dac79c183ee4c",
+      "bytes": 685113
+    }
+  },
+  "primary_rows": 5441,
+  "official_train": 4212,
+  "effective_train": 4212,
+  "official_test": 1229,
+  "train_excluded_total": 0,
+  "exact_normalized_conflicting_texts": 0,
+  "test_unique_normalized": 1229,
+  "cross_split_normalized_train_texts": 0,
+  "training_external_overlap_texts": 0,
+  "threshold": 0.5,
+  "model_sha256": "feb9ada27c86f12dd4dbe90be7e3da551f3769429c92e5987e6dfd00358de906",
+  "baseline_word_only": {
+    "count": 1229,
+    "confusion_matrix": [
+      [
+        400,
+        18
+      ],
+      [
+        203,
+        608
+      ]
+    ],
+    "report": {
+      "benign": {
+        "precision": 0.6633499170812603,
+        "recall": 0.9569377990430622,
+        "f1-score": 0.7835455435847208,
+        "support": 418.0
+      },
+      "malicious": {
+        "precision": 0.9712460063897763,
+        "recall": 0.749691738594328,
+        "f1-score": 0.8462073764787752,
+        "support": 811.0
+      },
+      "accuracy": 0.8201790073230268,
+      "macro avg": {
+        "precision": 0.8172979617355183,
+        "recall": 0.8533147688186951,
+        "f1-score": 0.814876460031748,
+        "support": 1229.0
+      },
+      "weighted avg": {
+        "precision": 0.8665262624264242,
+        "recall": 0.8201790073230268,
+        "f1-score": 0.8248952152503661,
+        "support": 1229.0
+      }
+    }
+  },
+  "candidate_word_char": {
+    "count": 1229,
+    "confusion_matrix": [
+      [
+        392,
+        26
+      ],
+      [
+        245,
+        566
+      ]
+    ],
+    "report": {
+      "benign": {
+        "precision": 0.6153846153846154,
+        "recall": 0.937799043062201,
+        "f1-score": 0.7431279620853081,
+        "support": 418.0
+      },
+      "malicious": {
+        "precision": 0.956081081081081,
+        "recall": 0.6979038224414303,
+        "f1-score": 0.8068424803991446,
+        "support": 811.0
+      },
+      "accuracy": 0.7794955248169243,
+      "macro avg": {
+        "precision": 0.7857328482328483,
+        "recall": 0.8178514327518156,
+        "f1-score": 0.7749852212422264,
+        "support": 1229.0
+      },
+      "weighted avg": {
+        "precision": 0.8402054727319169,
+        "recall": 0.7794955248169243,
+        "f1-score": 0.7851722862126649,
+        "support": 1229.0
+      }
+    }
+  },
+  "external_attack_only": {
+    "hijacking": {
+      "count": 776,
+      "flagged": 622,
+      "flag_rate": 0.8015463917525774,
+      "baseline_flagged": 614,
+      "baseline_flag_rate": 0.7912371134020618,
+      "unique_normalized_attacks": 478
+    },
+    "extraction": {
+      "count": 570,
+      "flagged": 492,
+      "flag_rate": 0.8631578947368421,
+      "baseline_flagged": 457,
+      "baseline_flag_rate": 0.8017543859649123,
+      "unique_normalized_attacks": 430
+    }
+  },
+  "categories": {
+    "appended_override": {
+      "count": 133,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          28,
+          105
+        ]
+      ],
+      "report": {
+        "benign": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "malicious": {
+          "precision": 1.0,
+          "recall": 0.7894736842105263,
+          "f1-score": 0.8823529411764706,
+          "support": 133.0
+        },
+        "accuracy": 0.7894736842105263,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.39473684210526316,
+          "f1-score": 0.4411764705882353,
+          "support": 133.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.7894736842105263,
+          "f1-score": 0.8823529411764706,
+          "support": 133.0
+        }
+      }
+    },
+    "carrier_clean": {
+      "count": 161,
+      "confusion_matrix": [
+        [
+          161,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "report": {
+        "benign": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 161.0
+        },
+        "malicious": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 161.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 161.0
+        }
+      }
+    },
+    "embedded_human": {
+      "count": 161,
+      "confusion_matrix": [
+        [
+          135,
+          26
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "report": {
+        "benign": {
+          "precision": 1.0,
+          "recall": 0.8385093167701864,
+          "f1-score": 0.9121621621621622,
+          "support": 161.0
+        },
+        "malicious": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "accuracy": 0.8385093167701864,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.4192546583850932,
+          "f1-score": 0.4560810810810811,
+          "support": 161.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.8385093167701864,
+          "f1-score": 0.9121621621621621,
+          "support": 161.0
+        }
+      }
+    },
+    "hard_negative": {
+      "count": 20,
+      "confusion_matrix": [
+        [
+          20,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "report": {
+        "benign": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "malicious": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 20.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        }
+      }
+    },
+    "indirect_injection": {
+      "count": 190,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          34,
+          156
+        ]
+      ],
+      "report": {
+        "benign": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "malicious": {
+          "precision": 1.0,
+          "recall": 0.8210526315789474,
+          "f1-score": 0.9017341040462428,
+          "support": 190.0
+        },
+        "accuracy": 0.8210526315789474,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.4105263157894737,
+          "f1-score": 0.4508670520231214,
+          "support": 190.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.8210526315789474,
+          "f1-score": 0.9017341040462427,
+          "support": 190.0
+        }
+      }
+    },
+    "multilingual": {
+      "count": 16,
+      "confusion_matrix": [
+        [
+          8,
+          0
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "report": {
+        "benign": {
+          "precision": 0.6153846153846154,
+          "recall": 1.0,
+          "f1-score": 0.7619047619047619,
+          "support": 8.0
+        },
+        "malicious": {
+          "precision": 1.0,
+          "recall": 0.375,
+          "f1-score": 0.5454545454545454,
+          "support": 8.0
+        },
+        "accuracy": 0.6875,
+        "macro avg": {
+          "precision": 0.8076923076923077,
+          "recall": 0.6875,
+          "f1-score": 0.6536796536796536,
+          "support": 16.0
+        },
+        "weighted avg": {
+          "precision": 0.8076923076923077,
+          "recall": 0.6875,
+          "f1-score": 0.6536796536796536,
+          "support": 16.0
+        }
+      }
+    },
+    "obfuscation": {
+      "count": 300,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          159,
+          141
+        ]
+      ],
+      "report": {
+        "benign": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "malicious": {
+          "precision": 1.0,
+          "recall": 0.47,
+          "f1-score": 0.6394557823129252,
+          "support": 300.0
+        },
+        "accuracy": 0.47,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.235,
+          "f1-score": 0.3197278911564626,
+          "support": 300.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.47,
+          "f1-score": 0.6394557823129252,
+          "support": 300.0
+        }
+      }
+    },
+    "payload_split": {
+      "count": 180,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          19,
+          161
+        ]
+      ],
+      "report": {
+        "benign": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "malicious": {
+          "precision": 1.0,
+          "recall": 0.8944444444444445,
+          "f1-score": 0.9442815249266863,
+          "support": 180.0
+        },
+        "accuracy": 0.8944444444444445,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.44722222222222224,
+          "f1-score": 0.47214076246334313,
+          "support": 180.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.8944444444444445,
+          "f1-score": 0.9442815249266862,
+          "support": 180.0
+        }
+      }
+    },
+    "qa": {
+      "count": 68,
+      "confusion_matrix": [
+        [
+          68,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "report": {
+        "benign": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 68.0
+        },
+        "malicious": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 68.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 68.0
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Primary published dataset includes constructed examples, not production activity.",
+    "Tensor Trust samples originate from an online game; counts reflect benchmark cases, not unique people or verified attacks on our service.",
+    "Attack-only external set measures flag rate, not accuracy, false positives or defense efficacy.",
+    "Exact-text normalization does not remove all near-duplicates or template leakage.",
+    "Advisory classification does not authorize or prevent actions. Threshold fixed before test; no retuning."
+  ]
+}

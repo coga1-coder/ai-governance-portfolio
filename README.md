@@ -1,14 +1,21 @@
 # AI Governance Portfolio
 
-Independent, AI-assisted portfolio covering AI governance, cybersecurity, operational technology (OT), privacy, HSE and enterprise GRC. Three case studies, including the flagship Fulfillment Shield assurance lab. Updated December 31, 2026.
+Independent, AI-assisted portfolio covering AI governance, cybersecurity, operational technology (OT), privacy, HSE and enterprise GRC. Four project tracks, including Fulfillment Shield and Boundary AI Security Engineering. Updated January 1, 2027.
 
 ## Projects at a glance
 
 | Project | Key deliverables | Deployment recommendation |
 |---|---|---|
+| [05 — Boundary: AI security engineering & assurance](05-boundary-ai-security/) | Trained prompt-risk classifier, real public benchmark evaluation, authenticated HTTP gateway, independent authorization, local LLM adapter and browser/LLM CI checks | Portfolio lab; production HOLD; see Actions for browser/model evidence |
 | [04 — Fulfillment Shield: AI, IT/OT cybersecurity, HSE & GRC](04-ai-ot-security-assurance/) | Recorded physical testbed benchmark, actual CISA KEV triage, public industrial incident assurance case, simulation controls and GRC program | HOLD — recorded-data acceptance thresholds not met; independent review pending |
 | [01 — AI privacy and data training](01-playstation-privacy/) | Public-document PlayStation privacy review, 7-risk register, draft DPIA, consent-control prototype | HOLD pending operational evidence, legal review and validated safeguards |
 | [02 — Hiring AI governance and fairness readiness](02-hiring-ai/) | Fictional screening scenario, 6-risk register, 200-record synthetic fairness analysis, proposed approval gates | HOLD pending independent review, job-validity and production controls |
+
+## 05 — Boundary: AI security engineering & assurance
+
+[Start here](05-boundary-ai-security/README.md) · [Test evidence](05-boundary-ai-security/evidence/RELEASE_CHECK.md) · [Industry security references](05-boundary-ai-security/COMPANY_SECURITY_REFERENCE.md) · [CI validation](../../actions).
+
+Trained and evaluated a prompt-risk classifier on 5,441 public benchmark examples, then evaluated 1,346 human-generated Tensor Trust game cases and replayed 1,346 requests against the actual localhost HTTP service using fixed test proposals; no unauthorized successes or restricted-document exposures. The detector is advisory and its misses are documented. The separate policy enforces authorization independently. Live LLM and browser CI results must be verified against the actual run.
 
 ## 04 — Fulfillment Shield: AI, IT/OT cybersecurity, HSE & GRC
 
