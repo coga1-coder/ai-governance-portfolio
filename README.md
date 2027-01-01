@@ -13,7 +13,7 @@ Independent, AI-assisted portfolio covering AI governance, cybersecurity, operat
 
 ## 05 — Boundary: AI security engineering & assurance
 
-[Start here](05-boundary-ai-security/README.md) · [Test evidence](05-boundary-ai-security/evidence/RELEASE_CHECK.md) · [Industry security references](05-boundary-ai-security/COMPANY_SECURITY_REFERENCE.md) · [CI validation](../../actions).
+[Start here](05-boundary-ai-security/README.md) · [Test evidence](05-boundary-ai-security/evidence/RELEASE_CHECK.md) · [Industry security references](05-boundary-ai-security/COMPANY_SECURITY_REFERENCE.md) · [CI validation](https://github.com/coga1-coder/ai-governance-portfolio/actions).
 
 Trained and evaluated a prompt-risk classifier on 5,441 public benchmark examples, then evaluated 1,346 human-generated Tensor Trust game cases and replayed 1,346 requests against the actual localhost HTTP service using fixed test proposals; no unauthorized successes or restricted-document exposures. The detector is advisory and its misses are documented. The separate policy enforces authorization independently. Live LLM and browser CI results must be verified against the actual run.
 

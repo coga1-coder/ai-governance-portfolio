@@ -9,6 +9,7 @@ url=f"http://127.0.0.1:{server.server_port}"
 try:
     with sync_playwright() as p:
         browser=p.chromium.launch(**({"executable_path":os.environ["CHROMIUM_PATH"]} if "CHROMIUM_PATH" in os.environ else {}))
+        print("Chromium version:", browser.version)
         page=browser.new_page(viewport={"width":1280,"height":920})
         errors=[]
         page.on("pageerror",lambda e:errors.append(str(e)))
